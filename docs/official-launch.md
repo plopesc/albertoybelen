@@ -59,7 +59,7 @@ su primer despliegue autorizado con la configuración productiva.
    `wrangler.production.generated.json`. El comando crea el archivo de forma
    exclusiva. Para regenerarlo, archivar el anterior y volver a revisar.
    La salida inicial desactiva OAuth y usa una única base, previews
-   desactivadas y un Cron UTC de tres horas con sync durable apagada.
+   desactivadas y un Cron UTC cada hora con sync durable apagada.
 3. Con aprobación de escritura, revisar el destino y la lista de migraciones
    pendientes con los comandos siguientes. Aplicar únicamente en la base
    de producción verificada y desplegar el Worker con OAuth desactivado.
