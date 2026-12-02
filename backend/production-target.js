@@ -5,7 +5,7 @@ export const PRODUCTION_WORKER = 'albertoybelen-api';
 export const PRODUCTION_DATABASE = 'albertoybelen-db';
 export const PRODUCTION_DATASET = 'production-strava-v1';
 export const PRODUCTION_MIGRATION = '0001_production_strava.sql';
-export const PRODUCTION_CRON = '0 */3 * * *';
+export const PRODUCTION_CRON = '0 * * * *';
 export const PRODUCTION_ADMIN_PATH = '/admin/production';
 export const PRODUCTION_SETTINGS = OFFICIAL_CHALLENGE;
 
